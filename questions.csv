@@ -1,0 +1,4 @@
+Card Type,Question,A,B,C,D,Answer
+true false,In Python self is a key word.,True,False,,,f
+multiple choice,To test an individual method:,The entire program must run without error,The test method must start with the word test,The test method must pass,The method must return a value,B
+fill in blank,The .get("age") method will return __________ if age does not exist as a key in the dictionary.,,,,,None
